@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <title>ARS Protocolo</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>ARS – Protocolo Douglas Prime</h1>
+    <p>Operação 100% pré‑jogo | até T‑5</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Informe apenas o jogo</h2>
+      <input type="text" id="match" placeholder="Ex.: Ceará x Flamengo" />
+      <button id="btnGenerate">Gerar protocolo</button>
+    </section>
+
+    <section class="card">
+      <h2>Dados do jogo</h2>
+      <p>Liga: <span id="league"></span></p>
+      <p>Data/Hora: <span id="datetime"></span></p>
+      <p>Árbitro: <span id="referee"></span></p>
+      <p>Odd Casa: <span id="oddHome"></span></p>
+      <p>Odd Empate: <span id="oddDraw"></span></p>
+      <p>Odd Fora: <span id="oddAway"></span></p>
+    </section>
+
+    <section class="card">
+      <h2>Resultados ARS</h2>
+      <p>EV: <span id="ev"></span></p>
+      <p>EV-Score: <span id="evScore"></span></p>
+      <p>ARS-Score: <span id="arsScore"></span></p>
+      <p>Stake sugerida: <span id="stake"></span></p>
+      <p>Decisão: <span id="decision"></span></p>
+    </section>
+
+    <section class="card">
+      <h2>Histórico</h2>
+      <table id="historyTable"><tbody></tbody></table>
+    </section>
+  </main>
+
+  <script src="assets/js/storage.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

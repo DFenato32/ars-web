@@ -1,0 +1,25 @@
+{
+  "league": "Brasileirão Série A",
+  "datetime": "2025-12-05T21:30",
+  "market": "1x2 Visitante",
+  "odd": 2.55,
+  "oddOpen": 2.70,
+  "completude": {
+    "form": 3,
+    "homeAway": 2,
+    "xg": 3,
+    "players": 2,
+    "ref": 2,
+    "injuries": 2,
+    "lineup": 2,
+    "market": 3,
+    "context": 3
+  },
+  "notas": {
+    "team": 7,
+    "context": 8,
+    "micro": 6,
+    "ref": 6,
+    "market": 7
+  }
+}

@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; background: #111; color: #eee; margin: 0; }
+header { background: #222; padding: 20px; text-align: center; }
+.card { background: #1c1c1c; margin: 20px; padding: 20px; border-radius: 8px; }
+button { padding: 10px 20px; background: #4caf50; color: #fff; border: none; border-radius: 5px; cursor: pointer; }
+button:hover { background: #45a049; }
+table { width: 100%; border-collapse: collapse; }
+td, th { border: 1px solid #444; padding: 8px; }
